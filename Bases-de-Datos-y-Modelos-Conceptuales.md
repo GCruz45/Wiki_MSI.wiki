@@ -16,8 +16,8 @@ Una vez se pone en operación la base de datos, es posible que se encuentren pro
 
 # Modelos de Datos Conceptuales
 En la sección anterior, en el segundo paso del ciclo de desarrollo de una base de datos (diseño lógico), se mencionaron los modelos conceptuales cómo una herramienta para realizar diseños lógicos. Aquí, procederé a ahondar algo más respecto a estos modelos.
-Para empezar, hay que entender que los modelos conceptuales son modelos desarrollados para expresar los diversos datos de un sistema de información a través de conceptos propios de estos. Estos especifican las relaciones entre las entidades de mayor nivel dentro de una base de datos, sin incluir información sobre sus atributos o características.
-Usualmente poseen dos conceptos importantes: entidades y relaciones.
+Para empezar, hay que entender que los modelos conceptuales son modelos desarrollados para expresar los diversos datos de un sistema de información a través de conceptos propios de estos. Estos especifican las relaciones entre las entidades de mayor nivel dentro de una base de datos.
+Usualmente poseen tres conceptos importantes: entidades, relaciones y atributos.
 1. **Entidad**    
 Es la base del modelo. Se entiende por entidad todo aquello de lo que nos interese guardar su información. Usualmente denotan una persona, lugar, evento o cosa con interés informativo. A una ocurrencia en particular de una entidad se le conoce cómo una instancia de dicha entidad.
 1. **Relación**    
@@ -29,3 +29,5 @@ Dentro de una relación, las entidades que participan en esta pueden tener un ro
 No todas las relaciones definen asociaciones obligatorias. La participación es la característica que determina si una entidad está obligada a pertenecer a esta relación o no.
    1. **Cardinalidad**    
 Esta característica define a cuantas instancias de una misma entidad aplica esta relación. Usualmente define si la relación aplica a una única instancia, o a múltiples instancias.
+1. **Atributos**
+Representan cada uno de los campos de información relevantes a las entidades. Representan, cómo tal, la información que compone a una entidad. En algunos modelos, también, se manejan atributos en las relaciones, pues es importante almacenar información de estas relaciones sin que haya necesidad de almacenarla en las entidades que participan en esta.
