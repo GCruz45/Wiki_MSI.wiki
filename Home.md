@@ -4,5 +4,5 @@ En esta Wiki se discutirán diversos aspectos revisados en el curso de Modelado 
 
 # Tabla de Contenidos
 Las siguientes son las páginas que conforman la Wiki, junto al orden en que se encuentran las mismas:
-* Inicio
+* [Inicio](https://github.com/GCruz45/Wiki_MSI/wiki)
 * Introducción
