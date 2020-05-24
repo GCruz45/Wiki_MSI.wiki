@@ -9,3 +9,6 @@ Las siguientes son las páginas que conforman la Wiki, junto al orden en que se 
    1. [¿Qué es un Sistema de Información?](https://github.com/GCruz45/Wiki_MSI/wiki/Introducci%C3%B3n#qu%C3%A9-es-un-sistema-de-informaci%C3%B3n)
    1. [¿Qué es el modelado de sistemas de información?](https://github.com/GCruz45/Wiki_MSI/wiki/Introducci%C3%B3n#qu%C3%A9-es-el-modelado-de-sistemas-de-informaci%C3%B3n)
    1. [¿Qué es una base de datos?](https://github.com/GCruz45/Wiki_MSI/wiki/Introducci%C3%B3n#qu%C3%A9-es-una-base-de-datos)
+1. [Bases de Datos y Modelos Conceptuales](https://github.com/GCruz45/Wiki_MSI/wiki/Bases-de-Datos-y-Modelos-Conceptuales)
+   1. [Diseño de una base de datos](https://github.com/GCruz45/Wiki_MSI/wiki/Bases-de-Datos-y-Modelos-Conceptuales#dise%C3%B1o-de-una-base-de-datos)
+   1. [Modelos de Datos Conceptuales](https://github.com/GCruz45/Wiki_MSI/wiki/Bases-de-Datos-y-Modelos-Conceptuales#modelos-de-datos-conceptuales)
