@@ -1,5 +1,4 @@
-# Inicio
-Bienvenidos a la Wiki sobre el Modelado de Sistemas de Información!
+Bienvenidos a la Wiki sobre Modelado de Sistemas de Información!
 
 En esta Wiki se discutirán diversos aspectos revisados en el curso de Modelado de Sistemas de Información de la Universidad Icesi durante el semestre 2020-I, a manera de resumen del mismo. El proyecto aquí expuesto hace parte de la evaluación final del curso.
 
