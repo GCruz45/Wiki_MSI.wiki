@@ -23,9 +23,9 @@ Es la base del modelo. Se entiende por entidad todo aquello de lo que nos intere
 1. **Relación**    
 Representan la forma en que dos o más entidades se asocian entre sí. Cómo tal, no hay una definición física o conceptual de las relaciones por fuera de la asociación entre dos o más entidades, y poseen diversas características dependiendo del tipo de asociación que definan.
 Generalmente, una relación tiene tres características importantes: roles, participación y cardinalidad.
-   1. **Rol***    
+   1. **Rol**    
 Dentro de una relación, las entidades que participan en esta pueden tener un rol específico.
-   1. **Participación***    
+   1. **Participación**    
 No todas las relaciones definen asociaciones obligatorias. La participación es la característica que determina si una entidad está obligada a pertenecer a esta relación o no.
    1. **Cardinalidad**    
 Esta característica define a cuantas instancias de una misma entidad aplica esta relación. Usualmente define si la relación aplica a una única instancia, o a múltiples instancias.
