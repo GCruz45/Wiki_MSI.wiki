@@ -13,7 +13,7 @@ Son la forma en que se asocian dos entidades. Existen de diversos tipos: binaria
 
 # Entidades Débiles
 En algunos casos, no tiene sentido que una entidad exista a menos que esta haga parte de una relación. A este tipo de entidades se les conoce cómo entidades débiles, y no es necesario almacenar información de estas por fuera de una relación en la que participen. Estas entidades no tienen un atributo clave, y se representan en la notación de Chen cómo un rectángulo de doble borde.
-[https://i.imgur.com/CQafcGK.png](Modelo ER - Entidades Débiles)
+![Modelo ER - Entidades Débiles](https://i.imgur.com/CQafcGK.png)
 
 # Modelo Final
 En la notación de Chen, este es el modelo Entidad-Relación que representa el ejemplo de Unity Games:
