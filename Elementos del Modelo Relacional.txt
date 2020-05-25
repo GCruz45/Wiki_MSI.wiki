@@ -24,6 +24,3 @@ La unidad mas importante del modelo relacional son las relaciones, que pueden en
 
 	Database Schemas:
 		Son formas de representar una base de datos en un lenguaje formal por medio de un conjunto de sentencias llamadas Restricciones de Integridad. Estas aseguran que las diferentes partes del Schema sean compatibles entre si.
-	
-https://en.wikipedia.org/wiki/Database_schema
-http://ict.udlap.mx/people/carlos/is341/bases03.html
