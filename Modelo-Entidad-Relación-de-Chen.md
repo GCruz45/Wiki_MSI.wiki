@@ -17,4 +17,5 @@ En algunos casos, no tiene sentido que una entidad exista a menos que esta haga 
 
 # Modelo Final
 En la notación de Chen, este es el modelo Entidad-Relación que representa el ejemplo de Unity Games:
-[https://i.imgur.com/kYnNfhV.png](Modelo ER - Ejemplo  Unity)
+
+![Modelo ER - Ejemplo Unity](https://i.imgur.com/kYnNfhV.png)
