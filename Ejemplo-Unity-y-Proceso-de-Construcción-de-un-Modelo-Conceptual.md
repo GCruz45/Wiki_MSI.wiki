@@ -10,7 +10,7 @@ Además, cómo Unity es una plataforma emergente, busca premiar a las compañía
 Finalmente, cómo el objetivo de Unity es que todos puedan jugar con todos, sin importar la plataforma en que lo hagan, se da la posibilidad de que el usuario se conecté a los servidores privados propios de Unity, en los que se puede conectar cualquiera sin importar desde dónde esté jugando. Cada que un jugador decida crear un nuevo servidor privado, puede asignar un límite de jugadores y debe asignar una contraseña al servidor, para que sólo sus amigos se puedan unir al mismo.
 
 # Proceso de Construcción de un Modelo Conceptual
-Con el anterior ejemplo ya dado, se puede pasar a explicar cómo se realiza un Modelo Conceptual. El proceso cómo tal se da en 4 pasos, los cuales son los siguientes:
+Con el anterior ejemplo ya dado, se puede pasar a explicar cómo se realiza un Modelo Conceptual. El proceso cómo tal se da en 5 pasos, los cuales son los siguientes:
 * **1. Identificar los Entidades y Atributos:**    
 Es importante mantener siempre en cuenta el contexto de el sistema de información que se está manejando, para evitar esfuerzo innecesario al buscar entidades o relaciones que no sean relevantes en nuestro contexto. Con esto dicho, el identificar entidades y atributos es básicamente buscar los sustantivos en el enunciado. Una vez los tengamos listados, se pasa por un filtro, preguntandonos _¿me interesa almacenar esta información?_, y si lo hace, _¿este sustantivo tiene caracteristicas y datos complejos que me interesa almacenar?_ o _¿este sustantivo es más bien una de esas características?_.    Con la primera pregunta filtramos lo que nos interesa almacenar de lo que no. Con la segunda, separamos e identificamos las posibles entidades importantes para nuestro modelo, y en la tercera, identificamos los atributos de estas entidades.    Estas son las entidades y atributos que encontramos del ejemplo anterior:
    * Unity (no es relevante)
@@ -61,3 +61,7 @@ Sin embargo, es de notar que quedan dos atributos que no fueron asignados a ning
 * **4. Identificar los atributos de relaciones.**    
 En algunos casos, es necesario mantener información únicamente cuando exista una relación entre dos entidades. Este tipo de información se conoce cómo atributos de la relación a la que pertenece, y usualmente expresan información que no es necesariamente propia de alguna de las entidades participantes en esta, sino de la relación cómo tal.    
 Ejemplo de esto es el atributo Tiempo de Contrato, que, si bien no es propio de la desarrolladora, es propio de la relación que tiene con juego. Así, se sabe por cuanto tiempo el contrato del incentivo monetario se mantiene entre Unity y la Desarrolladora.
+
+* **5. Representación del Modelo Conceptual en un Lenguaje de Modelado**    
+Con los elementos obtenidos en los pasos anteriores, debería ser posible ya pasar a representar el modelo conceptual en un lenguaje de modelado de datos, con su sintaxis y reglas propias.    
+En las paginas siguientes se explicarán dos notaciones de Lenguajes de Modelado: El Modelo de Chen y el Modelo de Pata de Gallina (Crow's Foot).
