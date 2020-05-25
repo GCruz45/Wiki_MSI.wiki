@@ -1,4 +1,5 @@
 La unidad mas importante del modelo relacional son las relaciones, que pueden entenderse como un conjunto de tuplas que representan informacion. Los demas conceptos relacionados se expresan a continuacion:
+# Propiedades básicas
 	Relacion: Es una tabla con columnas y filas.
 	Atributo: Es el nombre de una columna en una relacion.
 	Dominio: Es el conjunto de valores permitidos en un atributo.
