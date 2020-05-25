@@ -51,7 +51,7 @@ En este caso, la notación se lee cómo "un usuario puede crear un servidor para
 
 ![Modelo PDG - Relaciones N-Arias](https://i.imgur.com/ms9VQ0P.png)
 
-# Resultado Final ejemplo Unity Games
+# Modelo Final
 Este es el resultado de realizar el proceso para la creación de un Modelo Conceptual con notación de pata de gallina:
 
 ![Modelo PDG - Ejemplo Unity](https://i.imgur.com/BLxtOh7.png)
