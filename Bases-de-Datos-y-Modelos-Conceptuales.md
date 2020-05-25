@@ -31,4 +31,8 @@ No todas las relaciones definen asociaciones obligatorias. La participación es 
 Esta característica define a cuantas instancias de una misma entidad aplica esta relación. Usualmente define si la relación aplica a una única instancia, o a múltiples instancias.
 1. **Atributos**
 Representan cada uno de los campos de información relevantes a las entidades. Representan, cómo tal, la información que compone a una entidad. En algunos modelos, también, se manejan atributos en las relaciones, pues es importante almacenar información de estas relaciones sin que haya necesidad de almacenarla en las entidades que participan en esta.    
-En este ejemplo, se muestra la notación del modelo entidad relación de Chen para atributos. Aquí, las burbujas que conectan con la entidad videojuego son las que representan los atributos de esta entidad.    ![modelo ER - Atributos](https://i.imgur.com/sUBgzgn.png)
+En este ejemplo, se muestra la notación del modelo entidad relación de Chen para atributos. Aquí, las burbujas que conectan con la entidad videojuego son las que representan los atributos de esta entidad.
+
+
+
+    ![modelo ER - Atributos](https://i.imgur.com/sUBgzgn.png)
