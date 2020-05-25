@@ -38,3 +38,4 @@ Las siguientes son las páginas que conforman la Wiki, junto al orden en que se 
 1. [Sintaxis en SQL](https://github.com/GCruz45/Wiki_MSI/wiki/Sintaxis-en-SQL)
    1. [Comandos comunes](https://github.com/GCruz45/Wiki_MSI/wiki/Sintaxis-en-SQL#https://github.com/GCruz45/Wiki_MSI/wiki/Sintaxis-en-SQL#comandos-comunes)
    1. [Tipos comunes de datos/dominios](https://github.com/GCruz45/Wiki_MSI/wiki/Sintaxis-en-SQL#tipos-comunes-de-datosdominios)
+1. [Buenas Prácticas en SQL](https://github.com/GCruz45/Wiki_MSI/wiki/Buenas-pr%C3%A1cticas-en-la-construcci%C3%B3n-de-una-base-de-datos)
