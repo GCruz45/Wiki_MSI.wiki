@@ -16,3 +16,4 @@ Las siguientes son las páginas que conforman la Wiki, junto al orden en que se 
 1. [Ejemplo Unity y Proceso de Construcción de un Modelo Conceptual](https://github.com/GCruz45/Wiki_MSI/wiki/Ejemplo-Unity-y-Proceso-de-Construcci%C3%B3n-de-un-Modelo-Conceptual)
    1. [Unity Games](https://github.com/GCruz45/Wiki_MSI/wiki/Ejemplo-Unity-y-Proceso-de-Construcci%C3%B3n-de-un-Modelo-Conceptual#unity-games)
    1. [Proceso de Construcción de un Modelo Conceptual](https://github.com/GCruz45/Wiki_MSI/wiki/Ejemplo-Unity-y-Proceso-de-Construcci%C3%B3n-de-un-Modelo-Conceptual#proceso-de-construcci%C3%B3n-de-un-modelo-conceptual)
+1. [Modelo Entidad Relación de Chen](https://github.com/GCruz45/Wiki_MSI/wiki/Modelo-Entidad-Relaci%C3%B3n-de-Chen)
