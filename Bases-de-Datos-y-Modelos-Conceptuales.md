@@ -19,7 +19,7 @@ En la sección anterior, en el segundo paso del ciclo de desarrollo de una base 
 Para empezar, hay que entender que los modelos conceptuales son modelos desarrollados para expresar los diversos datos de un sistema de información a través de conceptos propios de estos. Estos especifican las relaciones entre las entidades de mayor nivel dentro de una base de datos.
 Usualmente poseen tres conceptos importantes: entidades, relaciones y atributos.
 1. **Entidad**    
-Es la base del modelo. Se entiende por entidad todo aquello de lo que nos interese guardar su información. Usualmente denotan una persona, lugar, evento o cosa con interés informativo. A una ocurrencia en particular de una entidad se le conoce cómo una instancia de dicha entidad.
+Es la base del modelo. Se entiende por entidad todo aquello de lo que nos interese guardar su información. Usualmente denotan una persona, lugar, evento o cosa con interés informativo. A una ocurrencia en particular de una entidad se le conoce cómo una instancia de dicha entidad.    A continuación, una representación de una entidad según el modelo entidad relación de Chen![Cuadrado con una entidad](https://i.imgur.com/xpPdSr0.png)
 1. **Relación**    
 Representan la forma en que dos o más entidades se asocian entre sí. Cómo tal, no hay una definición física o conceptual de las relaciones por fuera de la asociación entre dos o más entidades, y poseen diversas características dependiendo del tipo de asociación que definan.
 Generalmente, una relación tiene tres características importantes: roles, participación y cardinalidad.
@@ -30,4 +30,5 @@ No todas las relaciones definen asociaciones obligatorias. La participación es 
    1. **Cardinalidad**    
 Esta característica define a cuantas instancias de una misma entidad aplica esta relación. Usualmente define si la relación aplica a una única instancia, o a múltiples instancias.
 1. **Atributos**
-Representan cada uno de los campos de información relevantes a las entidades. Representan, cómo tal, la información que compone a una entidad. En algunos modelos, también, se manejan atributos en las relaciones, pues es importante almacenar información de estas relaciones sin que haya necesidad de almacenarla en las entidades que participan en esta.
+Representan cada uno de los campos de información relevantes a las entidades. Representan, cómo tal, la información que compone a una entidad. En algunos modelos, también, se manejan atributos en las relaciones, pues es importante almacenar información de estas relaciones sin que haya necesidad de almacenarla en las entidades que participan en esta.    
+En este ejemplo, se muestra la notación del modelo entidad relación de Chen para atributos. Aquí, las burbujas que conectan con la entidad videojuego son las que representan los atributos de esta entidad.    ![modelo ER - Atributos](https://i.imgur.com/sUBgzgn.png)
