@@ -1,7 +1,7 @@
 En esta página, se listará el proceso general por el que se pasa a la hora de construir un modelo conceptual. Más adelante, se realizará este proceso en dos notaciones de modelado conceptuales: la de Chen y la de Pata de Gallina.
 Para hacer más claro y fácil de ilustrar este proceso, se hará más precisión en el ejemplo ya dado sobre el servicio de juegos en línea:
 
-Unity Games
+**Unity Games**    
 Unity Games es una plataforma emergente que busca entrar en el servicio de juegos en línea, apoyando la idea del juego libre y abierto entre las distintas plataformas. Para ello, Unity busca crear una nueva alternativa a los servicios ya existentes, en la que los usuarios se puedan conectar y jugar en linea con sus amigos, sin que haya ningún problema.
 Para entrar a jugar con Unity, lo primero que cada usuario debe hacer es registrarse. Para ello, se le pide información básica, cómo su nombre, edad, correo electrónico y plataforma desde la que entra a registrarse.
 Además de ello, cada que un usuario adquiera un nuevo juego, debe registrar al sistema que lo hizo. Para esto, es necesario dar el nombre del juego y la plataforma en la que se adquirió. El sistema, entonces, guardará el juego en su base de datos con un identificador único del juego.
