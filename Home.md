@@ -38,4 +38,8 @@ Las siguientes son las páginas que conforman la Wiki, junto al orden en que se 
 1. [Sintaxis en SQL](https://github.com/GCruz45/Wiki_MSI/wiki/Sintaxis-en-SQL)
    1. [Comandos comunes](https://github.com/GCruz45/Wiki_MSI/wiki/Sintaxis-en-SQL#https://github.com/GCruz45/Wiki_MSI/wiki/Sintaxis-en-SQL#comandos-comunes)
    1. [Tipos comunes de datos/dominios](https://github.com/GCruz45/Wiki_MSI/wiki/Sintaxis-en-SQL#tipos-comunes-de-datosdominios)
+1. [Transformar el modelo conceptual en relaciones o tablas](https://github.com/GCruz45/Wiki_MSI/wiki/Transformar-el-modelo-conceptual-en-relaciones-o-tablas)
+   1. [Pasar entidades a tablas](https://github.com/GCruz45/Wiki_MSI/wiki/Transformar-el-modelo-conceptual-en-relaciones-o-tablas#pasar-entidades-a-tablas)
+   1. [Pasar relaciones a tablas](https://github.com/GCruz45/Wiki_MSI/wiki/Transformar-el-modelo-conceptual-en-relaciones-o-tablas#pasar-relaciones-a-tablas)
+   1. [Agregar comentarios al código](https://github.com/GCruz45/Wiki_MSI/wiki/Transformar-el-modelo-conceptual-en-relaciones-o-tablas#agregar-comentarios-al-c%C3%B3digo)
 1. [Buenas Prácticas en SQL](https://github.com/GCruz45/Wiki_MSI/wiki/Buenas-pr%C3%A1cticas-en-la-construcci%C3%B3n-de-una-base-de-datos)
